@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <zz.md.gcl.electronic_cigarette.base.actionbar.ActionBar android:id="@id/myActionBar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/sp_size_18" android:textStyle="bold" android:textColor="@color/colorWhite" android:padding="@dimen/sp_size_15" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_size_100" android:text="@string/please" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:padding="@dimen/dimen_size_15" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_size_180">
+        <TextView android:textSize="@dimen/sp_size_25" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_1" android:background="@drawable/rec_bg_ova_gray5" android:layout_width="@dimen/dimen_size_60" android:layout_height="@dimen/dimen_size_60" android:layout_margin="@dimen/dimen_size_10" />
+        <TextView android:textSize="@dimen/sp_size_25" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_2" android:background="@drawable/rec_bg_ova_gray5" android:layout_width="@dimen/dimen_size_60" android:layout_height="@dimen/dimen_size_60" android:layout_margin="@dimen/dimen_size_10" />
+        <TextView android:textSize="@dimen/sp_size_25" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_3" android:background="@drawable/rec_bg_ova_gray5" android:layout_width="@dimen/dimen_size_60" android:layout_height="@dimen/dimen_size_60" android:layout_margin="@dimen/dimen_size_10" />
+        <TextView android:textSize="@dimen/sp_size_25" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_4" android:background="@drawable/rec_bg_ova_gray5" android:layout_width="@dimen/dimen_size_60" android:layout_height="@dimen/dimen_size_60" android:layout_margin="@dimen/dimen_size_10" />
+    </LinearLayout>
+    <GridView android:layout_gravity="bottom" android:id="@id/gv_keyboard" android:padding="@dimen/dimen_size_5" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="270.0dip" android:numColumns="3" android:overScrollMode="never" />
+</FrameLayout>

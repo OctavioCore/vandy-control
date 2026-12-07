@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <zz.md.gcl.electronic_cigarette.base.actionbar.ActionBar android:id="@id/myActionBar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textColor="@color/colorWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_15" android:layout_marginTop="@dimen/dimen_size_15" android:text="Name" />
+            <EditText android:textColor="@color/colorWhite" android:id="@id/et_name" android:background="@drawable/rec_bg_ova_gray2" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:maxLength="15" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/rec_bg_ova_gray2" android:padding="@dimen/dimen_size_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_10" android:layout_marginRight="@dimen/dimen_size_10">
+                <TextView android:textSize="@dimen/sp_size_16" android:textColor="@color/colorWhite" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Change profile photo" android:layout_weight="1.0" />
+                <zz.md.gcl.electronic_cigarette.view.CircleImageView android:id="@id/iv_userHead" android:layout_width="@dimen/dimen_size_50" android:layout_height="@dimen/dimen_size_50" android:layout_margin="@dimen/dimen_size_5" android:src="@mipmap/per_icon01" />
+                <ImageView android:layout_width="@dimen/dimen_size_15" android:layout_height="@dimen/dimen_size_15" android:src="@mipmap/mine_icon" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/sp_size_18" android:textStyle="bold" android:textColor="@color/colorBlack" android:gravity="center" android:id="@id/tv_signOut" android:background="@drawable/rec_bg_ova_white2" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:text="SIGN OUT" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

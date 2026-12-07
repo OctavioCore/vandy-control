@@ -1,0 +1,55 @@
+.class public Lcom/vise/xsnow/http/strategy/OnlyCacheStrategy;
+.super Lcom/vise/xsnow/http/strategy/CacheStrategy;
+.source "OnlyCacheStrategy.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lcom/vise/xsnow/http/strategy/CacheStrategy<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 15
+    invoke-direct {p0}, Lcom/vise/xsnow/http/strategy/CacheStrategy;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public execute(Lcom/vise/xsnow/http/core/ApiCache;Ljava/lang/String;Lio/reactivex/Observable;Ljava/lang/reflect/Type;)Lio/reactivex/Observable;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lcom/vise/xsnow/http/core/ApiCache;",
+            "Ljava/lang/String;",
+            "Lio/reactivex/Observable<",
+            "TT;>;",
+            "Ljava/lang/reflect/Type;",
+            ")",
+            "Lio/reactivex/Observable<",
+            "Lcom/vise/xsnow/http/mode/CacheResult<",
+            "TT;>;>;"
+        }
+    .end annotation
+
+    .line 18
+    invoke-virtual {p0, p1, p2, p4}, Lcom/vise/xsnow/http/strategy/OnlyCacheStrategy;->loadCache(Lcom/vise/xsnow/http/core/ApiCache;Ljava/lang/String;Ljava/lang/reflect/Type;)Lio/reactivex/Observable;
+
+    move-result-object p1
+
+    return-object p1
+.end method

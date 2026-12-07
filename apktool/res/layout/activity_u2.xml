@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/colorBackCircle" android:padding="@dimen/dimen_size_30" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/dimen_size_40" android:textColor="@color/colorWhite" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Welecome to \nVandy" />
+    <TextView android:textSize="@dimen/dimen_size_20" android:textColor="@color/colorWhite" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_size_20" android:text="To use the VANDY App you must be aged 21 years or above. Please verify your age before entering the App." />
+    <Button android:textSize="@dimen/dimen_size_15" android:textColor="@color/colorWhite" android:id="@id/btn_enter" android:background="@drawable/jbbg" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_45" android:layout_marginTop="@dimen/dimen_size_20" android:text="21+ Enter" />
+    <Button android:textSize="@dimen/dimen_size_15" android:id="@id/btn_exit" android:background="@drawable/whitebg" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_45" android:layout_marginTop="@dimen/dimen_size_20" android:text="Under 21" />
+    <TextView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</LinearLayout>

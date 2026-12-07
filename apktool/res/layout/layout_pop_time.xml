@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/rec_bg_shape_white" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_5">
+        <TextView android:textSize="@dimen/sp_size_13" android:textColor="@color/colorViolet" android:gravity="center" android:id="@id/tv_0s" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="0s" />
+        <View android:background="@color/colorGray3" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_0.5" />
+        <TextView android:textSize="@dimen/sp_size_13" android:textColor="@color/colorViolet" android:gravity="center" android:id="@id/tv_10s" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="10s" />
+        <View android:background="@color/colorGray3" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_0.5" />
+        <TextView android:textSize="@dimen/sp_size_13" android:textColor="@color/colorViolet" android:gravity="center" android:id="@id/tv_30s" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="30s" />
+        <View android:background="@color/colorGray3" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_0.5" />
+        <TextView android:textSize="@dimen/sp_size_13" android:textColor="@color/colorViolet" android:gravity="center" android:id="@id/tv_120s" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="120s" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sp_size_13" android:textColor="@color/colorBlue" android:gravity="center" android:id="@id/text_close" android:background="@drawable/rec_bg_shape_white" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="Cancel" />
+</LinearLayout>

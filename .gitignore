@@ -1,0 +1,17 @@
+# build artifacts
+*.apk
+*.idsig
+*.dex
+apktool/build/
+builds/
+
+# signing key — do not publish; back it up separately
+keystore/
+
+# jadx-decompiled original (30 MB, vendor's source — not needed to build;
+# regenerate locally with jadx from the original APK if you want to study it)
+reference/
+
+# os / editor junk
+.DS_Store
+*.swp

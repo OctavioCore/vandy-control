@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <zz.md.gcl.electronic_cigarette.base.actionbar.ActionBar android:id="@id/myActionBar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <zz.md.gcl.electronic_cigarette.view.tab.TabLayout android:id="@id/tabs" android:layout_width="fill_parent" android:layout_height="40.0dip" app:bottomLineHeight="0.0dip" app:dividerHeight="50.0dip" app:dividerWidth="0.0dip" app:tabBackground="@android:color/transparent" app:tabGravity="fill" app:tabIndicatorColor="@color/colorViolet" app:tabIndicatorHeight="2.0dip" app:tabIndicatorWidth="40.0dip" app:tabMode="fixed" app:tabSelectedTextColor="@color/colorViolet" app:tabTextColor="@color/colorWhite" />
+    <zz.md.gcl.electronic_cigarette.view.NoScrollViewPager android:id="@id/vp_pager" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</LinearLayout>

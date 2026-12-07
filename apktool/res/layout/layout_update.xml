@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_update" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="@dimen/dimen_size_100" android:layout_height="@dimen/dimen_size_100" android:src="@mipmap/icon_log2" />
+    <TextView android:textColor="@color/colorWhite" android:id="@id/tv_updatePercent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_size_20" android:text="Firmware Updating(0%)" />
+    <zz.md.gcl.electronic_cigarette.view.MySeekBar android:id="@id/seek" android:layout_width="@dimen/dimen_size_180" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_size_10" android:maxHeight="2.0dip" android:max="100" android:progress="0" android:progressDrawable="@drawable/color_gradient" android:minHeight="2.0dip" android:thumb="@null" android:splitTrack="false" style="?android:progressBarStyleHorizontal" />
+    <TextView android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_updateDetails" android:layout_width="230.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_size_20" android:text="Please do not take any operations on your device or app" android:lineSpacingExtra="@dimen/dimen_size_5" />
+    <TextView android:textSize="@dimen/sp_size_20" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_updateSuccess" android:padding="@dimen/dimen_size_10" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_size_20" android:text="COMPLETE" />
+</LinearLayout>

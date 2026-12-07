@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_size_15" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_pos" android:layout_width="50.0dip" android:layout_height="50.0dip" android:text="1" />
+    <SeekBar android:id="@id/seek" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxHeight="3.399994dip" android:max="100" android:progress="60" android:progressDrawable="@drawable/color_gradient" android:minHeight="3.399994dip" android:thumb="@mipmap/icon_seek" android:layout_weight="1.0" android:splitTrack="false" style="?android:progressBarStyleHorizontal" />
+    <TextView android:textSize="@dimen/sp_size_13" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_percent" android:layout_width="50.0dip" android:layout_height="50.0dip" android:text="10%" />
+</LinearLayout>

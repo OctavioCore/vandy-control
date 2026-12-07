@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <fragment android:name="com.google.android.gms.maps.SupportMapFragment" android:id="@id/map" android:layout_width="fill_parent" android:layout_height="fill_parent"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:map="http://schemas.android.com/apk/res-auto" />
+    <ImageView android:layout_gravity="center" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@mipmap/dingwei" />
+    <Button android:textColor="@color/colorWhite" android:layout_gravity="bottom" android:id="@id/btn_save" android:background="@drawable/rec_bg_ova_blue" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_margin="@dimen/sp_size_10" android:text="SAVE" />
+</FrameLayout>

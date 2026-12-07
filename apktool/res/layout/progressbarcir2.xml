@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/relativeLayoutWatting" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minWidth="88.0dip" android:minHeight="88.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center" android:id="@id/loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateDrawable="@drawable/bg_loading" android:indeterminateDuration="1500" />
+    <TextView android:textSize="@dimen/sp_size_10" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_name" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="升级准备中" />
+</LinearLayout>

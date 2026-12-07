@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/image" android:layout_width="fill_parent" android:layout_height="400.0dip" android:layout_margin="@dimen/dimen_size_10" android:src="@drawable/g_icon1" android:scaleType="fitXY" />
+    <TextView android:textSize="@dimen/dimen_size_18" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_share" android:padding="@dimen/dimen_size_10" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Share" />
+</LinearLayout>

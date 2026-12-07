@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_forget1" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/colorWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_15" android:layout_marginTop="@dimen/dimen_size_15" android:text="Email" />
+    <EditText android:textColor="@color/colorWhite" android:id="@id/et_email" android:background="@drawable/rec_bg_ova_gray2" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:maxLines="1" android:maxLength="35" />
+    <TextView android:textColor="@color/colorWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_11" android:text="@string/email" android:lineSpacingExtra="@dimen/dimen_size_5" />
+    <TextView android:textColor="@color/colorWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_15" android:layout_marginTop="@dimen/dimen_size_20" android:text="CODE" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/rec_bg_ova_gray2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10">
+        <EditText android:textColor="@color/colorWhite" android:id="@id/et_code" android:background="@null" android:padding="@dimen/dimen_size_10" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLength="10" android:layout_weight="1.0" android:inputType="number" />
+        <TextView android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_code" android:background="@drawable/rec_bg_ova_gray3" android:paddingLeft="@dimen/dimen_size_10" android:paddingTop="@dimen/dimen_size_5" android:paddingRight="@dimen/dimen_size_10" android:paddingBottom="@dimen/dimen_size_5" android:layout_width="@dimen/dimen_size_100" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dimen_size_5" android:text="Send code" />
+    </LinearLayout>
+    <TextView android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_next" android:background="@drawable/rec_bg_ova_gray" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:text="NEXT" />
+</LinearLayout>

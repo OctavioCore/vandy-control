@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="28" android:compileSdkVersionCodename="9" package="zz.md.gcl.electronic_cigarette" platformBuildVersionCode="161" platformBuildVersionName="1.6.1">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-feature android:name="android.hardware.camera"/>
+    <uses-feature android:name="android.hardware.camera.autofocus"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission-sdk-23 android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.SYSTEM_OVERLAY_WINDOW"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.BROADCAST_PACKAGE_ADDED"/>
+    <uses-permission android:name="android.permission.BROADCAST_PACKAGE_CHANGED"/>
+    <uses-permission android:name="android.permission.BROADCAST_PACKAGE_INSTALL"/>
+    <uses-permission android:name="android.permission.BROADCAST_PACKAGE_REPLACED"/>
+    <uses-permission android:name="android.permission.RESTART_PACKAGES"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+    <application android:allowBackup="true" android:appComponentFactory="android.support.v4.app.CoreComponentFactory" android:icon="@drawable/app_log" android:label="@string/app_name" android:name="zz.md.gcl.electronic_cigarette.a.MyApplication" android:networkSecurityConfig="@xml/network_security_config" android:resizeableActivity="true" android:roundIcon="@drawable/app_log" android:supportsRtl="true" android:theme="@style/AppTheme">
+        <activity android:name="zz.md.gcl.electronic_cigarette.U21Activity"/>
+        <activity android:name="zz.md.gcl.electronic_cigarette.main.mine.MapsActivity"/>
+        <activity android:name="zz.md.gcl.electronic_cigarette.login.WelcomeActivity" android:exported="true" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.MainActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.login.LoginActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.login.ForgetActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.login.ChangeActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.login.RegisterActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.mine.InformationActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.mine.MessageActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.mine.ActivitiesActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.mine.ActiveDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.mine.PrizeActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.mine.SNActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.mine.SNAddActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.mine.ServiceActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.store.StoreActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.store.RetailerActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.device.DeviceAddActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.device.FindDeviceActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.device.UpdateDeviceActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.device.UpdateDetailsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan|stateHidden"/>
+        <activity android:name="zz.md.gcl.electronic_cigarette.main.device.ControlDeviceActivity" android:screenOrientation="portrait"/>
+        <service android:enabled="true" android:exported="true" android:name="zz.md.gcl.electronic_cigarette.util.dfu.DfuService"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.device.UpdateFileActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.mine.ChangeEmailActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="zz.md.gcl.electronic_cigarette.main.device.DeviceTypeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="zz.md.gcl.electronic_cigarette.main.mine.WinningInformationActivity"/>
+        <activity android:name="zz.md.gcl.electronic_cigarette.main.device.DeviceVerificationActivity"/>
+        <activity android:name="zz.md.gcl.electronic_cigarette.main.device.ModifyActivity"/>
+        <activity android:name="zz.md.gcl.electronic_cigarette.login.LoginMenuActivity"/>
+        <activity android:name="zz.md.gcl.electronic_cigarette.TMActivity"/>
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="@string/google_maps_key"/>
+        <activity android:name="com.google.zxing.activity.CaptureActivity"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="android.support.VERSION" android:value="26.1.0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="1"/>
+    </application>
+</manifest>

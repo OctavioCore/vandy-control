@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@color/colorBlack" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/img_head" android:background="@color/colorWhite" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_100" android:layout_margin="@dimen/dimen_size_10" android:src="@drawable/g_device1" android:scaleType="fitXY" />
+        <TextView android:textSize="@dimen/sp_size_20" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center_vertical" android:id="@id/tv_name" android:background="@color/bg_mask" android:padding="@dimen/dimen_size_15" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/dimen_size_10" android:text="New York County" android:drawableRight="@mipmap/mine_icon" />
+    </FrameLayout>
+</LinearLayout>

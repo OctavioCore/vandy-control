@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_10" android:layout_marginTop="@dimen/dimen_size_10" android:layout_marginRight="@dimen/dimen_size_10">
+        <TextView android:textSize="@dimen/sp_size_13" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center_vertical" android:id="@id/tv_frequency" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="PUFF 000000" android:layout_weight="1.0" />
+        <ImageView android:id="@id/iv_battery1" android:layout_width="25.0dip" android:layout_height="12.0dip" android:src="@mipmap/icon_battery1" android:scaleType="centerInside" />
+        <ImageView android:id="@id/iv_battery2" android:layout_width="25.0dip" android:layout_height="12.0dip" android:src="@mipmap/icon_battery1" android:scaleType="centerInside" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sp_size_13" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center_vertical" android:id="@id/tv_resistance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_10" android:layout_marginTop="@dimen/dimen_size_5" android:layout_marginRight="@dimen/dimen_size_10" android:text="0.00" android:drawableRight="@mipmap/icon_ou" android:drawablePadding="@dimen/dimen_size_5" android:lineSpacingExtra="@dimen/dimen_size_5" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_180">
+        <zz.md.gcl.electronic_cigarette.view.cicle.CircleProgress android:layout_gravity="center_horizontal" android:id="@id/circleBarView" android:layout_width="250.0dip" android:layout_height="wrap_content" app:antiAlias="true" app:arcWidth="13.0dip" app:bgArcColor="@color/colorViolet2" app:bgArcWidth="13.0dip" app:startAngle="160" app:sweepAngle="220" app:textOffsetPercentInRadius="0.5" />
+        <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_voltage" android:background="@color/colorBlack" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_size_40" android:layout_marginTop="@dimen/dimen_size_50" android:text="0.5" />
+        <TextView android:textSize="25.0sp" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:layout_gravity="center_horizontal" android:background="@color/colorBlack" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_size_40" android:layout_marginTop="@dimen/dimen_size_100" android:text="V" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_10" android:layout_marginRight="@dimen/dimen_size_10">
+        <ImageView android:id="@id/iv_reduce" android:padding="@dimen/dimen_size_18" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/icon_jian" android:scaleType="centerInside" />
+        <SeekBar android:id="@id/seek" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxHeight="3.399994dip" android:progressDrawable="@drawable/color_gradient" android:minHeight="3.399994dip" android:thumb="@mipmap/icon_seek" android:layout_weight="1.0" android:splitTrack="false" style="?android:progressBarStyleHorizontal" />
+        <ImageView android:id="@id/iv_add" android:padding="@dimen/dimen_size_18" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/icon_jia" android:scaleType="centerInside" />
+    </LinearLayout>
+</LinearLayout>

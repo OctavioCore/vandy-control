@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/colorGray5" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/sp_size_14" android:textColor="@color/colorBlack2" android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_size_20" android:text="please fill in new name of the curve" />
+    <EditText android:textSize="@dimen/sp_size_14" android:textColor="@color/colorBlack2" android:id="@id/et_name" android:background="@drawable/rec_bg_ova_gray_line" android:padding="@dimen/dimen_size_10" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:hint="Save the curve as" android:maxLength="8" />
+    <View android:background="@color/colorGray" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_0.5" android:layout_marginTop="@dimen/dimen_size_5" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/sp_size_16" android:textColor="@color/colorViolet" android:gravity="center" android:id="@id/tv_cancel" android:padding="@dimen/dimen_size_15" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Cancel" android:layout_weight="1.0" />
+        <View android:background="@color/colorGray" android:layout_width="@dimen/dimen_size_0.5" android:layout_height="fill_parent" />
+        <TextView android:textSize="@dimen/sp_size_16" android:textColor="@color/colorViolet" android:gravity="center" android:id="@id/tv_submit" android:padding="@dimen/dimen_size_15" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="Save" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

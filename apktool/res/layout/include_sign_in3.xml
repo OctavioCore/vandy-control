@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_sign3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/colorWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_15" android:text="Birthday" />
+    <TextView android:textColor="@color/colorWhite" android:id="@id/tv_time" android:background="@drawable/rec_bg_ova_gray2" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:maxLength="15" android:drawableRight="@mipmap/mine_icon" />
+    <TextView android:textColor="@color/colorWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_11" android:text="@string/before_using" android:lineSpacingExtra="@dimen/dimen_size_5" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/rec_bg_ova_gray3" android:layout_width="@dimen/dimen_size_180" android:layout_height="@dimen/dimen_size_30" android:layout_margin="@dimen/dimen_size_10">
+        <TextView android:textSize="@dimen/sp_size_13" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_male" android:background="@drawable/rec_bg_ova_blue" android:layout_width="90.0dip" android:layout_height="@dimen/dimen_size_30" android:text="Male" />
+        <TextView android:textSize="@dimen/sp_size_13" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_female" android:layout_width="90.0dip" android:layout_height="@dimen/dimen_size_30" android:text="Female" />
+    </LinearLayout>
+    <CheckBox android:textColor="@color/colorWhite" android:gravity="center_vertical" android:id="@id/cb_agree" android:padding="@dimen/dimen_size_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_10" android:text="@string/agree" style="@style/CustomCheckBoxTheme" />
+    <TextView android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_login3" android:background="@drawable/rec_bg_ova_blue" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:text="SIGN IN" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@color/colorBlack" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/add_device_iv" android:background="@color/colorWhite" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_100" android:layout_margin="@dimen/dimen_size_10" android:src="@drawable/g_device1" android:scaleType="fitXY" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_name" android:background="@color/bg_mask" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/dimen_size_10">
+            <TextView android:textSize="@dimen/sp_size_20" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="bottom" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_5" android:text="New York County" />
+            <TextView android:textSize="@dimen/sp_size_16" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center_vertical" android:layout_gravity="bottom" android:id="@id/tv_ID" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_5" android:text="ID:66847454" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center|right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_20" android:src="@mipmap/mine_icon" />
+    </FrameLayout>
+</LinearLayout>

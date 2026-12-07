@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <zz.md.gcl.electronic_cigarette.view.FullScreenVideoView android:id="@id/vvSplash" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:gravity="center" android:id="@id/iv_back" android:layout_width="@dimen/dimen_size_50" android:layout_height="@dimen/dimen_size_50" android:layout_marginTop="@dimen/dimen_size_25" android:src="@mipmap/icon_back" android:scaleType="centerInside" />
+        <TextView android:textColor="@color/colorWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_15" android:layout_marginTop="@dimen/dimen_size_15" android:text="Name" />
+        <EditText android:textColor="@color/colorWhite" android:id="@id/et_email" android:background="@drawable/rec_bg_ova_gray2" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:singleLine="true" android:inputType="textPersonName" />
+        <TextView android:textSize="@dimen/sp_size_12" android:textColor="@color/colorWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_15" android:layout_marginBottom="@dimen/dimen_size_10" android:text="Please enter your name" />
+        <TextView android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_login" android:background="@drawable/rec_bg_ova_gray" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:text="START" />
+    </LinearLayout>
+</FrameLayout>

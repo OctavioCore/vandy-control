@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <zz.md.gcl.electronic_cigarette.base.actionbar.ActionBar android:id="@id/myActionBar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <WebView android:id="@id/web_content" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <Button android:textColor="@color/colorWhite" android:id="@id/btn_share" android:background="@color/bg_mask" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_45" android:text="Enter" />
+    <ImageView android:id="@id/iv_ad" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="450.0dip" android:src="@drawable/g_icon1" android:scaleType="fitXY" />
+    <TextView android:textSize="@dimen/sp_size_12" android:textColor="@color/colorWhite" android:gravity="center" android:padding="@dimen/dimen_size_10" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/active" android:lineSpacingExtra="@dimen/dimen_size_5" />
+    <TextView android:textSize="@dimen/sp_size_15" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_prize" android:padding="@dimen/dimen_size_10" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/prize" android:lineSpacingExtra="@dimen/dimen_size_5" />
+</LinearLayout>

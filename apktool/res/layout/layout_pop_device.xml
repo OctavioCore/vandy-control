@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_popup" android:background="@drawable/rec_bg_shape_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_5" android:layout_marginRight="@dimen/dimen_size_5">
+        <TextView android:textSize="@dimen/sp_size_11" android:textColor="@color/colorGray" android:gravity="center" android:padding="@dimen/dimen_size_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Select type" />
+        <View android:background="@color/colorGray3" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_200" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sp_size_13" android:textColor="@color/colorViolet" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/rec_bg_shape_white" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_40" android:layout_margin="@dimen/dimen_size_5" android:text="cancel" />
+</LinearLayout>

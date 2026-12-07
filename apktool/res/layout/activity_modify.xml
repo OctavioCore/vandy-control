@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <zz.md.gcl.electronic_cigarette.base.actionbar.ActionBar android:id="@id/myActionBar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ImageView android:id="@id/modify_iv" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_120" android:layout_margin="@dimen/dimen_size_10" android:src="@drawable/g_device1" android:scaleType="fitXY" />
+    <TextView android:textSize="@dimen/sp_size_20" android:textStyle="bold" android:textColor="@color/colorWhite" android:id="@id/tv_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_size_20" android:layout_marginRight="@dimen/dimen_size_20" android:layout_marginBottom="@dimen/dimen_size_10" android:text="PULSE DUAL" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_80" android:layout_marginLeft="@dimen/dimen_size_10" android:layout_marginRight="@dimen/dimen_size_10">
+        <ImageView android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_margin="@dimen/dimen_size_10" android:src="@mipmap/icon_modify" android:scaleType="fitXY" />
+        <TextView android:textSize="@dimen/sp_size_15" android:textColor="@color/colorWhite" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_size_20" android:layout_marginLeft="@dimen/dimen_size_30" android:layout_marginRight="@dimen/dimen_size_30" android:text="Enter a new name for the device" />
+        <EditText android:textSize="@dimen/sp_size_20" android:textStyle="bold" android:textColor="@color/colorWhite" android:textColorHint="@color/colorGray5" android:id="@id/et_name" android:background="@null" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_size_40" android:layout_marginLeft="@dimen/dimen_size_20" android:layout_marginTop="@dimen/dimen_size_20" android:layout_marginRight="@dimen/dimen_size_20" android:hint="NEW NAME" android:maxLength="15" android:inputType="textEmailAddress" />
+    </FrameLayout>
+    <TextView android:textStyle="bold" android:textColor="@color/colorBlack2" android:gravity="center" android:id="@id/tv_save" android:background="@drawable/rec_bg_ova_white2" android:padding="@dimen/dimen_size_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_10" android:text="SAVE" />
+</LinearLayout>

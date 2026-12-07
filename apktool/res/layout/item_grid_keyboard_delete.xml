@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/ll_back" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_margin="@dimen/dimen_size_2">
+        <ImageView android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@mipmap/icon_keyboard_back" android:scaleType="centerInside" />
+    </LinearLayout>
+</LinearLayout>

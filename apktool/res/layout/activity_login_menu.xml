@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <zz.md.gcl.electronic_cigarette.view.FullScreenVideoView android:id="@id/vvSplash" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_size_150">
+        <ImageView android:layout_width="@dimen/dimen_size_70" android:layout_height="@dimen/dimen_size_70" android:src="@drawable/app_log" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_size_50">
+        <TextView android:textSize="@dimen/sp_size_12" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="FULL STEAM AHEAD" />
+        <TextView android:textSize="@dimen/sp_size_15" android:textStyle="bold" android:textColor="@color/colorWhite" android:gravity="center" android:id="@id/tv_login" android:background="@drawable/rec_bg_ova_gray" android:padding="@dimen/dimen_size_12" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_size_20" android:text="Login" />
+    </LinearLayout>
+</FrameLayout>
