@@ -5,6 +5,7 @@ An offline rebuild of the official **Vandy Vape** companion Android app.
 The vendor abandoned the app years ago — its backend (`http://app.vandyvape.com:8088`) is dead, which made the original app unusable (it refuses to pass login). This project restores it as a fully **offline, phone-only** application: no server, no account, no network features — just the local device manager and the Bluetooth (BLE) device control the app was actually good at.
 
 > **Not affiliated with Vandy Vape.** The original APK is the vendor's copyrighted work. This repo exists to keep already-owned hardware usable; it contains a modified repack of the vendor's app for personal, non-commercial use. If the vendor objects, this will be taken down.
+> **The code contains some leftover API keys, and other stuff, from the original APK** - none of that works, but feel free to fool around as much as you'd like. If the keys extracted from an app build the manufacturer didn't bother supporting, loosely flying around the internet, are still alive... Whoever owns them deserves all your tomfoolery anyway.
 
 ---
 
